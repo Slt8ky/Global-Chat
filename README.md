@@ -1,5 +1,3 @@
-# 📄 Project Documentation
-
 ## 📝 Project Overview
 A fully functional **real-time social chat application** built with **Next.js**, **Shadcn UI**, and **Supabase**.  
 Supports **real-time friend management**, **link sharing**, **instant messaging**, and multiple advanced optimized features.  
